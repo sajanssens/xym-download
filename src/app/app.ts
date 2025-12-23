@@ -1,9 +1,9 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import {Component, signal} from '@angular/core';
+import {Download} from './download/download';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [Download],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

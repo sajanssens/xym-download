@@ -1,0 +1,31 @@
+<div class="download-container">
+  <h1>Download Xymphonia Aflevering</h1>
+
+  <div class="form-section">
+    <mat-form-field appearance="outline">
+      <mat-label>Kies een datum</mat-label>
+      <input matInput [matDatepicker]="picker" (dateChange)="onDateChange($event.value)" (click)="picker.open()">
+      <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+      <mat-datepicker #picker></mat-datepicker>
+    </mat-form-field>
+  </div>
+
+  @if (selectedDate) {
+    <div class="downloads-section">
+      <h2>Download Links
+
+      </h2>
+      <div class="download-link">
+        <a [href]="downloadUrl1" target="_blank" download>
+          20:00 - {{ selectedDate | date:'dd/MM/yyyy' }}
+        </a>
+      </div>
+      <div class="download-link">
+        <a [href]="downloadUrl2" target="_blank" download>
+          21:00 - {{ selectedDate | date:'dd/MM/yyyy' }}
+        </a>
+      </div>
+    </div>
+  }
+</div>
+
